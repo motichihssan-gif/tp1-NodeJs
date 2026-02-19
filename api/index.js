@@ -31,5 +31,12 @@ CalculRouter.route("/produit").post((req, res) => {
 
 app.use("/api/v1/calculs", CalculRouter);
 
+// ⭐ route accueil (option mais conseillé)
+app.get("/", (req, res) => {
+  res.json({
+    message: "API TP1 NodeJs fonctionne 🚀",
+  });
+});
+
 // ⚠️ obligatoire pour Vercel
 module.exports = app;

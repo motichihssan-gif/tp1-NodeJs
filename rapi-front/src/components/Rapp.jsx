@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 
 // ✅ TON BACKEND VERCEL
-const API_BASE = "http://localhost:3001";
+const API_BASE = "https://tp1-node-js.vercel.app";
 
 export default function Rapp() {
   const [n1, setN1] = useState("4");
